@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[48,)"
+license="MIT"
+
+[[mods]]
+modId="questboard"
+version="1.0.0"
+displayName="Quest Board"
+description='''Три задания в правом верхнем углу экрана, ячейка сдачи предметов, награды и таймеры.'''
+
+[[dependencies.questboard]]
+modId="forge"
+mandatory=true
+versionRange="[48,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.questboard]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.2,1.21)"
+ordering="NONE"
+side="BOTH"
